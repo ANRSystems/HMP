@@ -1,0 +1,20 @@
+/target
+
+# Warden runtime artifacts (regenerated per-checkout)
+.warden.audit
+.warden.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Claude Code per-user settings (project-shared settings.json is OK to commit)
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

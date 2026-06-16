@@ -1,0 +1,27 @@
+# warden configuration
+# Each rule can be toggled on/off here; per-rule sections configure the rule.
+
+[rules]
+do_not_change = true
+experiments_isolation = true
+secrets = true
+
+[do_not_change]
+# Files warden must protect from edits without explicit human approval.
+files = [
+  "llm_context/DO_NOT_CHANGE.md",
+]
+# Documents to parse for *additional* protected paths.
+# Format expected inside the source doc: markdown list of paths.
+sources = [
+  "llm_context/DO_NOT_CHANGE.md",
+]
+
+[experiments_isolation]
+# Code under these roots is "production" — it may not import from experiment_roots.
+production_roots = ["crates/", "src/"]
+
+experiment_roots = ["experiments/"]
+
+[secrets]
+# No knobs yet; uses built-in detectors.

@@ -1,0 +1,33 @@
+# SPDX-License-Identifier: Apache-2.0
+# AI Usage Disclosure - https://github.com/ANRSystems/ai-usage-spec
+version: "0.1"
+overall: collaborative
+
+areas:
+  code:
+    level: collaborative
+    reviewed: true
+  tests:
+    level: collaborative
+    reviewed: true
+  documentation:
+    level: collaborative
+    reviewed: true
+  design:
+    level: collaborative
+    reviewed: true
+  assets: none
+  data: none
+
+# DERIVED: true because every AI-involved area is marked reviewed.
+human_reviewed: true
+
+tools:
+  - "Claude (Anthropic)"
+
+disclosed_by: "ANR Systems"
+updated: "2026-06-16"
+notes: >
+  HMP was developed with AI assistance across implementation, tests,
+  documentation, and project methodology. AI-produced output has been reviewed
+  by a human maintainer before release.
