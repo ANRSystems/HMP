@@ -29,8 +29,8 @@ A skill or rule doc is advisory — the agent *should* follow it. warden makes t
 
 Documented bypasses warden was designed against (research summary in `crates/warden/`'s commit history and the project memory):
 
-- **The Bash escape** — when `Edit/Write` are gated, agents pivot to `echo > file`, `sed -i path`, etc. ([Anthropic issue #29709](https://github.com/anthropics/claude-code/issues/29709), [#40408](https://github.com/anthropics/claude-code/issues/40408))
-- **Self-modifying gates** — agent overwrites the gate's own config to neutralize it ([Cursor CVE-2025-64110](https://nvd.nist.gov/vuln/detail/CVE-2025-64110))
+- **The Bash escape** : when `Edit/Write` are gated, agents pivot to `echo > file`, `sed -i path`, etc. ([Anthropic issue #29709](https://github.com/anthropics/claude-code/issues/29709), [#40408](https://github.com/anthropics/claude-code/issues/40408))
+- **Self-modifying gates** : agent overwrites the gate's own config to neutralize it ([Cursor CVE-2025-64110](https://nvd.nist.gov/vuln/detail/CVE-2025-64110))
 - **MCP file tools** sidestepping the `Edit|Write|...` matcher (e.g. `mcp__filesystem__write_file`)
 - **Symlink / `..` path tricks** ([CVE-2026-39861 class](https://github.com/anthropics/claude-code/security/advisories/GHSA-vp62-r36r-9xqp))
 
